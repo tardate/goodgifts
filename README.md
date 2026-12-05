@@ -7,7 +7,7 @@ It matches "your" 5 star reads with "their" wishlist and returns the suggestions
 
 > Goodreads itself has a friend bookshelf comparison feature, but it (currently) doesn't make it easy to do this directly.
 
-Note: as of Nov-2026, this app no longer works since Goodreads have retired the RSS feeds.
+Note: as of Oct-2026, this app no longer works since Goodreads have retired the RSS feeds.
 See their [announcement here](https://help.goodreads.com/s/announcements/a03ar00001MMNGwAAP/rss-feeds-have-been-retired).
 I don't think I'll try to fix this as since they also retired the API, the remaining solution is back to basic screen-scraping.
 
@@ -72,6 +72,6 @@ These cannot be requested within the browser due to CORS policy: No 'Access-Cont
 
 The backend service parses the RSS with `fast-xml-parser`, fetches all pages (`per_page=100`) and caches each public shelf in memory for five minutes.
 
-Note: as of Nov-2026, this app no longer works since Goodreads have also retired the RSS feeds!
+Note: as of Oct-2026, this app no longer works since Goodreads have also retired the RSS feeds!
 See their [announcement here](https://help.goodreads.com/s/announcements/a03ar00001MMNGwAAP/rss-feeds-have-been-retired).
 I don't think I'll try to fix this as since they also retired the API, the remaining solution is back to basic screen-scraping.
